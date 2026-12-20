@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./logo_primary_dark_en.svg">
   <source media="(prefers-color-scheme: light)" srcset="./logo_primary_light_en.svg">
-  <img alt="Libellaro" src="./logo_horizontal_light.svg" width="440">
+  <img alt="Libellaro" src="./logo_primary_light_en.svg" width="440">
 </picture>
 
 Застосунок для професійної роботи з натяжними стелями.
