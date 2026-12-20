@@ -6,11 +6,9 @@
   <img alt="Libellaro" src="./logo_horizontal_light.svg" width="440">
 </picture>
 
-### Від заміру до шедевру
-
 Застосунок для професійної роботи з натяжними стелями.
 
-# [⬇ Завантажити Libellaro для Android](https://github.com/aleks-nl5/libellaro-releases/releases/latest/download/libellaro.apk)
+ [⬇ Завантажити Libellaro для Android](https://github.com/aleks-nl5/libellaro-releases/releases/latest/download/libellaro.apk)
 
 Android 11 або новіший
 
