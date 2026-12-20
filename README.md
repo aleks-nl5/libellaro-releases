@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./logo_horizontal_dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./logo_horizontal_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./logo_primary_dark_en.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./logo_primary_light_en.svg">
   <img alt="Libellaro" src="./logo_horizontal_light.svg" width="440">
 </picture>
 
