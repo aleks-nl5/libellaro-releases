@@ -6,39 +6,46 @@
   <img alt="Libellaro" src="./logo_primary_light_en.svg" width="440">
 </picture>
 
-Застосунок для професійної роботи з натяжними стелями.
+**Від заміру до шедевру**
 
- [⬇ Завантажити Libellaro для Android](https://github.com/aleks-nl5/libellaro-releases/releases/latest/download/libellaro.apk)
+Професійний застосунок для роботи з натяжними стелями.
 
-Android 11 або новіший
+[**Завантажити Libellaro для Android**](https://github.com/aleks-nl5/libellaro-releases/releases/latest/download/libellaro.apk)
 
-[Усі релізи](https://github.com/aleks-nl5/libellaro-releases/releases)
+Android 11 або новіший · Смартфони та планшети
+
+[Усі релізи](https://github.com/aleks-nl5/libellaro-releases/releases) · Українська · [English](README.en.md)
 
 </div>
 
----
+## Можливості
 
-## Встановлення
+- Заміри приміщень, креслення та розрахунок геометрії стелі.
+- Облік клієнтів, об’єктів і робіт.
+- Прайс матеріалів і послуг, калькулятор та кошториси.
+- Індивідуальні та зведені кошториси у PDF.
+- Календар робіт і нагадування.
+- Локальне зберігання даних, резервні копії та блокування застосунку.
 
-1. Завантажте APK за посиланням вище.
-2. Відкрийте завантажений файл.
-3. Якщо Android запросить дозвіл на встановлення,
-   підтвердьте його для джерела завантаження.
-4. Запустіть Libellaro та виконайте активацію.
+## Документація
 
-## Оновлення
+- [Встановлення, активація та оновлення](docs/uk/installation.md)
+- [Посібник користувача](docs/uk/user-guide.md)
+- [Поширені запитання](docs/uk/faq.md)
+- [Історія версій](https://github.com/aleks-nl5/libellaro-releases/releases)
+- [Конфіденційність](docs/uk/privacy.md)
+- [Авторські права та ліцензування](docs/uk/license.md)
 
-Нові версії доступні безпосередньо в застосунку,
-у розділі «Про застосунок».
+## Контакти
 
-Для оновлення не потрібно видаляти попередню версію.
+[Telegram @libellaro](https://t.me/libellaro) · [WhatsApp](https://wa.me/46727643538) · [Технічна підтримка](docs/uk/support.md)
 
 ---
 
 <div align="center">
 
-**Libellaro**
+© 2026 Oleksandr Alkhimov. Всі права захищені.
 
-From measurement to masterpiece
+Libellaro — програмне забезпечення із закритим вихідним кодом.
 
 </div>
