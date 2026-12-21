@@ -10,7 +10,7 @@ Version 1.0 · 21 December 2026
 
 Libellaro is proprietary, closed-source Android software primarily intended for Ukrainian stretch ceiling installers. The licensor is Oleksandr Alkhimov, a private individual in Sweden.
 
-These terms define the right to use Libellaro. They apply after proper acceptance by the user when obtaining a licence. Downloading the APK does not itself grant an activated licence.
+These terms define the right to use Libellaro. Before the initial licence is issued, the user confirms acceptance of this version of the EULA in private correspondence through the official Telegram or WhatsApp contacts. The owner records the version and date of acceptance. Downloading the APK does not itself constitute acceptance or grant an activated licence.
 
 ## 2. Right of use
 
@@ -26,7 +26,7 @@ The licence is cryptographically bound to the key of a particular installation. 
 
 Each new installation — including after uninstalling and reinstalling, a device reset or replacement — requires a new licence. A normal in-place update that preserves the installation key does not require reactivation.
 
-If a device is replaced, reset or the app is reinstalled, the licence is reissued to the same user free of charge. Contact [support](support.md) and supply your name, contact details and new activation request. Reissuance to replace an installation does not grant an additional licence for simultaneous use on multiple installations.
+If a device is replaced, reset or the app is reinstalled, the licence is reissued to the same user free of charge. Contact [support](support.md) and supply your name, contact details and new activation request. Reissuance to replace an installation does not grant an additional licence for simultaneous use on multiple installations. Simultaneous use on multiple devices or installations requires a separate licence for each installation.
 
 Technical inability to transfer a key does not limit any rights that cannot be restricted by law. Working data is transferred separately using a backup rather than by transferring the licence.
 
