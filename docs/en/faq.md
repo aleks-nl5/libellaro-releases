@@ -15,7 +15,10 @@ No. Install the update over the current version.
 Check notification and reminder permissions, background activity restrictions and Android battery settings.
 
 **How can I move data to another device?**  
-Create a backup and retain its password. Install the app on the new device, arrange activation and restore your backup. Verify your data before deleting the old installation.
+Create a backup and retain its password. Install the app on the new device, obtain a new licence (reissuance to the same user is free of charge) and restore your backup. Verify your data before deleting the old installation.
+
+**Can a licence be transferred to another installation?**  
+No, it is technically bound to a specific installation. Even reinstalling on the same device requires a new licence. A normal in-place update does not require reactivation.
 
 **Where can I get help?**  
 [Contact support](support.md).
