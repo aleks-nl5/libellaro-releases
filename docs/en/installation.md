@@ -14,10 +14,10 @@
 
 1. Create a request on the activation screen.
 2. Copy the request or use the share action.
-3. Send it to [support](support.md).
+3. Read the [Licence Terms](license.md) and [Privacy Policy](privacy.md). Send the activation request, your name and contact details to [support](support.md), and confirm acceptance of the Licence Terms.
 4. Once you receive your licence, paste it or import the supplied file and confirm activation.
 
-The licence is linked to the installed app’s key. A new device or a reinstallation may require a new activation.
+A licence is bound to one installation. Uninstalling and reinstalling, resetting or replacing the device requires a new licence. Reissuance to the same user is free of charge.
 
 ## Updates
 
