@@ -10,7 +10,7 @@ Libellaro is primarily intended for Ukrainian stretch ceiling installers. This p
 
 Oleksandr Alkhimov, a private individual in Sweden, is the controller of personal data he receives for Libellaro licence administration and support.
 
-Contact: [Telegram @libellaro](https://t.me/libellaro) · [WhatsApp +46 72 764 35 38](https://wa.me/46727643538).
+Contact: [Telegram @libellaro](https://t.me/libellaro) · [WhatsApp Business +46 72 764 35 38](https://wa.me/46727643538).
 
 ## 2. Working data on the device
 
@@ -45,10 +45,11 @@ Cryptographic licence verification takes place locally; data is not used for aut
 Libellaro uses Android permissions for reminders, notifications, operation after device restart, system calendar access and biometric unlocking according to the relevant settings. Android performs biometric verification: the application does not receive fingerprints or biometric templates.
 
 - GitHub is used for APK downloads, update checks and documentation. It may process IP addresses and technical network request information. [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
-- Telegram and WhatsApp are used for communication, activation and support. They process contact details, messages and technical information under their own policies: [Telegram](https://telegram.org/privacy), [WhatsApp](https://www.whatsapp.com/legal/privacy-policy-eea).
+- Telegram is used for communication, activation and support. Telegram acts as an independent controller for processing data for its own service. Ordinary chats are stored in Telegram's cloud and do not have end-to-end encryption; secret chats use end-to-end encryption. The service also processes account and technical information. [Telegram Privacy Policy](https://telegram.org/privacy).
+- The official Libellaro account uses WhatsApp Business. For user contact information processed on behalf of the Libellaro owner, the [WhatsApp Business App Terms](https://www.whatsapp.com/legal/WhatsApp-Terms-for-WhatsApp-Business-App) and [WhatsApp Business Data Processing Terms](https://www.whatsapp.com/legal/business-data-processing-terms) apply within their specified scope. Where WhatsApp determines the purposes and means of processing itself, the [WhatsApp Privacy Policy](https://www.whatsapp.com/legal/privacy-policy) and [WhatsApp Business App Privacy Policy](https://www.whatsapp.com/legal/business-app-privacy-policy) apply. Personal WhatsApp messages are protected by end-to-end encryption; this does not mean that metadata, copies of messages on participants' devices or backups are fully protected against third-party access. For activation, we recommend WhatsApp or a Telegram secret chat.
 - At the user's choice, Android may pass entries to a connected system calendar and files, messages or addresses to other selected apps or services. Further processing depends on those services and their settings.
 
-Third-party providers may process information outside Ukraine and the European Economic Area (EEA). Their policies provide information about international transfers. Where the Libellaro owner makes a transfer outside the EEA subject to the GDPR, the owner must ensure a valid legal basis and the safeguards required by GDPR Chapter V. Information about relevant safeguards may be requested from the owner. Data may also be disclosed to competent authorities where required by law.
+Third-party providers may process information outside Ukraine and the European Economic Area (EEA). Under its privacy policy, Telegram provides for European Commission standard contractual clauses for transfers among relevant group companies. For contact information processing covered by the WhatsApp Business terms, the [WhatsApp Business Data Transfer Addendum](https://www.whatsapp.com/legal/business-data-transfer-addendum) provides for transfers from WhatsApp Ireland Limited to companies in the US and onward transfers under relevant mechanisms, including the EU–US Data Privacy Framework or standard contractual clauses where applicable. Provider safeguards apply only within the scope of their respective terms. Where the Libellaro owner makes a transfer outside the EEA subject to the GDPR, the owner must ensure a valid legal basis and the safeguards required by GDPR Chapter V. Information about relevant safeguards may be requested from the owner. Data may also be disclosed to competent authorities where required by law.
 
 ## 6. Data retention and protection
 
