@@ -14,7 +14,7 @@
 
 1. Create a request on the activation screen.
 2. Copy the request or use the share action.
-3. Read the [Licence Terms](license.md) and [Privacy Policy](privacy.md). Send the activation request, your name and contact details to [support](support.md), and confirm acceptance of the Licence Terms.
+3. Read the [Licence Terms](license.md) and [Privacy Policy](privacy.md). Send the activation request, your name and contact details to [support](support.md), and confirm acceptance of the Licence Terms in private correspondence before the initial licence is issued, as described on the [support page](support.md#activation).
 4. Once you receive your licence, paste it or import the supplied file and confirm activation.
 
 A licence is bound to one installation. Uninstalling and reinstalling, resetting or replacing the device requires a new licence. Reissuance to the same user is free of charge.
