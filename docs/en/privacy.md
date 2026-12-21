@@ -27,12 +27,12 @@ Backups are created in encrypted form. Users choose their storage location, expo
 | Data | Purpose |
 |---|---|
 | User's name and contact details (e.g. Telegram or WhatsApp) | Identifying the licence recipient, communication and reactivation |
-| Activation request, installation public key or its fingerprint, licence identifier, issue date and necessary administrative records | Issuing, verifying and servicing licences |
+| Activation request, installation public key or its fingerprint, licence identifier, issue date, date and version of the accepted EULA and necessary administrative records | Issuing, verifying and servicing licences |
 | Support requests, supplied device model, Android and Libellaro versions, problem description and voluntarily supplied material | Handling requests and resolving problems |
 
 Activation requires a name, contact details and an activation request. Without them, the owner may be unable to issue or reissue a licence. The installation's private cryptographic key is not transferred: the request contains the public key, not the private key.
 
-For ordinary support, provide only information needed to resolve the issue. Do not send passwords, private keys or backups containing customer data; redact personal data from screenshots. These data are not used for advertising profiling or sold.
+For ordinary support, provide only information needed to resolve the issue. Do not send passwords, private keys or backups containing customer data; redact personal data from screenshots. These data are not used for advertising profiling or promotional messaging, and are not sold.
 
 ## 4. Lawful bases
 
@@ -63,7 +63,7 @@ The owner restricts access to the registry and administrative data, using availa
 
 Depending on applicable law, including Ukrainian personal data protection law and the GDPR, you may request information about processing, access to your data, rectification, erasure or restriction of processing, object to processing and, where the relevant conditions are met, receive your data for portability. Where processing is based on consent, you may withdraw it without affecting the lawfulness of earlier processing.
 
-For data received by the owner, use the contact details in section 1. For data held only in your app, use its available data management features; for data transferred to other services, use their respective mechanisms.
+For data received by the owner, including erasure requests, use the contact details in section 1. The owner will handle the request, verifying the person's identity if needed, within the time limits prescribed by law. If certain data cannot be erased because lawful grounds for continued retention exist, the owner will explain the reason. For data held only in your app, use its available data management features; for data transferred to other services, use their respective mechanisms.
 
 You may lodge a complaint with a competent authority, such as the [Ukrainian Parliament Commissioner for Human Rights](https://ombudsman.gov.ua/uk/zahist-personalnih-danih-faq), the [Swedish Authority for Privacy Protection (IMY)](https://www.imy.se/en/complaint), or another appropriate supervisory authority where provided by law.
 
