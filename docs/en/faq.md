@@ -20,5 +20,8 @@ Create a backup and retain its password. Install the app on the new device, obta
 **Can a licence be transferred to another installation?**  
 No, it is technically bound to a specific installation. Even reinstalling on the same device requires a new licence. A normal in-place update does not require reactivation.
 
+**Can I use Libellaro on multiple devices simultaneously?**  
+Yes, but a separate licence is required for each installation.
+
 **Where can I get help?**  
 [Contact support](support.md).
